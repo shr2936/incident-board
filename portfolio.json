@@ -1,0 +1,13 @@
+{
+  "title": "Real-time incident response board",
+  "domain": "Full-stack / real-time systems",
+  "summary": "Collaborative incident board with live WebSocket sync, optimistic UI with version-based conflict handling, idempotent writes, reconnect replay and server-enforced roles. React, Node, SQLite.",
+  "highlights": [
+    "One server write path for HTTP and WebSocket: validation, roles, version check and idempotency in a single SQLite transaction",
+    "Reconnect replays missed events from an append-only log and resends queued writes without duplicating them",
+    "Tests cover conflicts, lost acknowledgements, permission bypass attempts and a two-browser Playwright run"
+  ],
+  "stack": ["TypeScript", "React", "Node.js", "Express", "WebSocket", "SQLite", "Zod", "Vitest", "Playwright"],
+  "image": "docs/images/board.png",
+  "folder": "incident-board"
+}

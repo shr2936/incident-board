@@ -1,0 +1,46 @@
+{
+  "measuredAt": "2026-12-18T15:49:08.956Z",
+  "machine": {
+    "cpu": "Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz",
+    "logicalCpus": 8,
+    "memoryGiB": 8,
+    "os": "win32 10.0.26300",
+    "node": "v21.7.1"
+  },
+  "method": "loopback, 200 sequential note writes per client count after 20 warm-up writes",
+  "unit": "ms",
+  "results": [
+    {
+      "clients": 2,
+      "deliveries": 400,
+      "p50": 3,
+      "p95": 15.48,
+      "p99": 26.82,
+      "allReachedP95": 15.48
+    },
+    {
+      "clients": 10,
+      "deliveries": 2000,
+      "p50": 3.17,
+      "p95": 11.59,
+      "p99": 17.46,
+      "allReachedP95": 12.36
+    },
+    {
+      "clients": 50,
+      "deliveries": 10000,
+      "p50": 5.93,
+      "p95": 17.95,
+      "p99": 25.17,
+      "allReachedP95": 21.36
+    },
+    {
+      "clients": 200,
+      "deliveries": 40000,
+      "p50": 16.71,
+      "p95": 38.73,
+      "p99": 49.96,
+      "allReachedP95": 51.58
+    }
+  ]
+}
